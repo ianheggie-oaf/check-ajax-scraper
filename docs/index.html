@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Headless browser check</title>
+  <script src="page.js" defer></script>
+  <style>
+    body { font-family: sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+    .application { border: 1px solid #ccc; border-radius: 4px; padding: 0.5rem 1rem; margin: 0.5rem 0; }
+    .application dt { font-weight: bold; }
+    #end { margin-top: 1rem; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Headless browser check</h1>
+  <p>
+    Test page for <a href="https://github.com/ianheggie-oaf/check-ajax-scraper">check-ajax-scraper</a>.
+    Enter a number and click Generate. The page adds that many fictional applications, one every
+    half second, then a final line saying it has finished. None of it exists until the JavaScript runs,
+    so only a working browser can see it.
+  </p>
+
+  <form id="generate-form">
+    <label for="count">Number of applications</label>
+    <input type="number" id="count" name="count" min="1" max="100" value="5">
+    <button type="submit" id="generate">Generate</button>
+  </form>
+
+  <div id="results"></div>
+</body>
+</html>
